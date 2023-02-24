@@ -1,6 +1,6 @@
-# Modding Guides
+# Tools
 
 
 | Guide | Description |
 | -------- | -------- | 
-| [[Writing LPAI Scripts]]  | Write Scripts that Process NPCs in the Background |
+| [[Multi-Page Menu]]  | Multi-Page Menu For LifePlay Scripts |
